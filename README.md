@@ -1,4 +1,3 @@
-
 # Awesome WARDOGS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Link check](https://github.com/uberswe/awesome-wardogs/actions/workflows/link-check.yml/badge.svg)](https://github.com/uberswe/awesome-wardogs/actions/workflows/link-check.yml)
 
 > A curated list of official channels, community tools, wikis, guides, creators, servers, and reference material for WARDOGS.
